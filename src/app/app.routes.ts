@@ -17,8 +17,8 @@ export const routes: Routes = [
     { path: 'carrito', component: Carrito },
     { path: 'favorito', component: Fav },
     { path: 'ofertas', component: Ofertas },
-    { path: 'contactos', component: Contacto },
-    { path: 'producto', component: Productos },
+    { path: 'contacto', component: Contacto },
+    { path: 'productos', component: Productos },
     { path: 'registro', component: Registro },
 
     { path: '**', redirectTo: 'inicio' }

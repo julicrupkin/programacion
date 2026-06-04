@@ -1,0 +1,48 @@
+nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar{
+
+    display: flex;
+    
+}
+
+
+.buscador input{
+padding: 12px 20px;
+border: none;
+outline: none;
+border-radius: 999px;
+background: white;
+box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+.iconos{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.iconos i{
+    font-size: 20px;
+    cursor: pointer;
+    color: #355233;
+    transition: 3s;
+}
+.iconos i:hover{
+    transform: scale(1.1);
+    color: #557c55;
+}
+.container-fluid{
+        background: #f5f1eb;
+    text-decoration: none;
+    color: #333;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: italic;
+
+    transition: 3s;
+}

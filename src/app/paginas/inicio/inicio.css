@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background: #f5f1eb;
+}
+header{
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1{
+    color: #355233;
+    font-size: 32px;
+}
+.hero{
+    width: 85%;
+    margin: auto;
+    margin-top: 40px;
+    background: white;
+    border-radius: 30px;
+    padding: 50px;
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+    backdrop-filter: blur(12px);
+    gap: 50px;
+}
+.texto{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.texto span{
+color: #557c55;
+font-size: 14px;
+}
+.texto h2{
+    font-size: 55px;
+    margin: 20px 0;
+
+}
+.texto p{
+color: #666;
+margin-bottom: 25px;
+}
+.texto button{
+    padding: 15px 35px;
+    border: none;
+    background: #557c55;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.foto{
+    width: 100%;
+    position: relative;
+    height: 680px;
+    object-fit: cover;
+    filter: blur(2px);
+    display: block;
+    margin-top: 5.5%;
+}

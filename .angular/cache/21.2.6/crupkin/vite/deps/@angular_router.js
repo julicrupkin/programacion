@@ -1,4 +1,7 @@
 import {
+  Title
+} from "./chunk-XNJ2LQNG.js";
+import {
   HashLocationStrategy,
   LOCATION_INITIALIZED,
   Location,
@@ -8,9 +11,8 @@ import {
   PathLocationStrategy,
   PlatformLocation,
   PlatformNavigation,
-  Title,
   ViewportScroller
-} from "./chunk-5NCBJT6C.js";
+} from "./chunk-ZVAOURJJ.js";
 import {
   APP_BOOTSTRAP_LISTENER,
   ApplicationRef,

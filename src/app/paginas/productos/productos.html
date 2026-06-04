@@ -1,1 +1,28 @@
-<p>productos works!</p>
+<div class="contenedor"> 
+<div class="titulo">
+  <h1>Productos</h1>
+   <p>Elegí tus favoritos y llevá tu experiencia al siguiente nivel.</p>
+</div>
+<div class="categorias">
+  <button class="activo">Todos</button>
+  <button>Mates</button>
+  <button>Termos</button>
+  <button>Bombillas</button>
+  <button>Yerbas</button>
+</div>
+
+<div class="cuerpoProductos"> 
+@for(p of Productos; track p.id) { 
+@if(p.disponibilidad){
+<div class="card" style="width: 18rem;">
+  <img src="{{p.imagen}}" >
+  <div class="card-body">
+    <h5 class="card-title">{{p.nombre}}</h5>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+}
+}
+</div>
+</div>

@@ -1,0 +1,47 @@
+
+ 
+ 
+ 
+ .cuerpoProductos{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.cardImagen{
+    width: 200px;
+    height: 250px;
+    background: rgb(182, 248, 199);
+} 
+.titulo{
+    margin-top: 50px;
+}
+.titulo h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: #1e1e1e;
+    margin-bottom: 10px;
+}
+.titulo p{
+    color: #666;
+    font-size: 15px;
+}
+.categorias{
+    display:flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+.categorias button{
+    padding: 12px 28px;
+    border-radius: 10px;
+    border: 1px solid #d8d2ca;
+    background: transparent;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+.categorias .activo{
+    background: #4f6947;
+    color: white;
+    border: none;
+}
